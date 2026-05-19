@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply m-0 bg-slate-950 text-slate-50;
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+@keyframes room-reaction-fly {
+  0% {
+    transform: translateX(-50%) translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-50%) translateY(-280px) scale(1.2);
+    opacity: 0;
+  }
+}
+
+.room-reaction-fly {
+  animation: room-reaction-fly 2.75s ease-out forwards;
+}
